@@ -1,5 +1,7 @@
 # Como o Parser lê uma seção
 
+**Antes da tarefa, carregue o [Parser integral](../NEXO_PARSER.md) na configuração de instruções do agente, em System instructions ou no canal equivalente da plataforma.** Em seguida, envie o Prompt operacional como solicitação do usuário. O [guia de configuração](configuracao.md) explica a escolha do canal.
+
 O título abre um escopo. O bloco de controle, quando presente, define a leitura desse escopo. O corpo traz o conteúdo. O próximo título de nível igual ou superior encerra a seção.
 
 ```markdown
