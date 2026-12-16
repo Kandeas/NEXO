@@ -2,6 +2,11 @@
 
 O Parser e os esqueletos têm versões independentes. A data abaixo identifica a edição desta documentação.
 
+## 2026-12-16 · Configuração do Parser
+
+- O [modo recomendado de uso](docs/configuracao.md) passa a apresentar explicitamente o carregamento integral do Parser em System instructions ou no canal de configuração da aplicação documentado pelo ambiente.
+- A apresentação, o experimento e o guia para agentes explicam a relação entre essa configuração e o Prompt operacional. Os bons resultados com configuração de sistema são registrados como relato do autor.
+
 ## 2026-12-16 · Guia para agentes de IA
 
 - [Isso não é para humanos](isso-nao-e-para-humanos/README.md) reúne o roteiro de estudo, exercícios de interpretação e exemplos de como ensinar o NEXO.

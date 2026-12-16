@@ -14,6 +14,14 @@ A frase “apresente o resultado em uma linha” pode ser uma ordem, uma prefer�
 
 O NEXO é uma metodologia para organizar o contexto e o fluxo de informação em sistemas de IA. Na escrita, separa duas decisões. **O esqueleto orienta o autor** sobre o que declarar e onde. **O Parser orienta o modelo** sobre como interpretar o texto recebido. Ao preencher um esqueleto com o conteúdo de uma tarefa, você cria uma instância.
 
+## Modo recomendado de uso
+
+**Coloque o conteúdo integral de [NEXO_PARSER.md](NEXO_PARSER.md) na configuração de instruções do agente, em System instructions ou no canal equivalente oferecido pelo ambiente. Depois, envie os Prompts operacionais preenchidos com os esqueletos.**
+
+A configuração define como interpretar a tarefa e os recursos. O autor relata bons resultados nos testes em que o Parser foi carregado como instrução de sistema. A posição na hierarquia de instruções é parte dessa forma de uso.
+
+Veja [como configurar o agente](docs/configuracao.md), incluindo plataformas que oferecem `developer instructions` ou `instructions` para as regras da aplicação. Ao comparar resultados, registre o canal efetivamente usado para carregar o Parser.
+
 ## A mesma frase em dois contextos
 
 ```markdown
@@ -49,7 +57,7 @@ A primeira ocorrência define o formato da entrega. A segunda pertence ao chamad
 
 [Parser integral](NEXO_PARSER.md) · [Contrato de autoria](especificacao/contrato.md) · [16 casos de aceite](especificacao/casos.md) · [Exemplo preenchido](exemplo/triagem.md) · [Guia em PDF](NEXO_Parser_e_Esqueletos.pdf)
 
-O Parser é um contrato de interpretação escrito em linguagem natural. Para usá-lo com IA, forneça-o integralmente como instrução autorizada antes da tarefa, disponibilize os recursos referenciados e envie o Prompt preenchido. A adesão do modelo precisa ser verificada em cada ambiente.
+O Parser é um contrato de interpretação escrito em linguagem natural. Carregue-o integralmente na [configuração do agente](docs/configuracao.md), disponibilize os recursos referenciados e envie o Prompt preenchido. Use o experimento de leitura para verificar a execução nesse ambiente.
 
 ## Reproduza o exemplo localmente
 
