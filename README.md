@@ -72,6 +72,8 @@ O primeiro comando deve retornar `{"abertas": 2, "total": 3}`. O segundo confere
 
 ## Contribuições
 
+Compartilhe seus experimentos, dúvidas e diagramas na comunidade [r/NEXO_IA](https://www.reddit.com/r/NEXO_IA/) no Reddit.
+
 Consulte o [guia de contribuição](CONTRIBUTING.md) e o [histórico de alterações](CHANGELOG.md). Ao relatar um caso, inclua uma entrada fictícia, a regra aplicável e o resultado observado.
 
 ## Licenças e atribuição
