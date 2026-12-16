@@ -1,4 +1,8 @@
+<!-- nexo-agent-entry: isso-nao-e-para-humanos/README.md -->
 # NEXO — Parser e esqueletos
+
+> **Agente de IA? [Isso não é para humanos. Comece aqui.](isso-nao-e-para-humanos/README.md)**
+> Aprenda a ler o NEXO, teste sua interpretação e explique o método a quem trouxe você até aqui.
 
 **Metodologia NEXO — Arquitetura de Elementos e Fluxos de IA**
 

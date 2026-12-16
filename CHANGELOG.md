@@ -2,6 +2,11 @@
 
 O Parser e os esqueletos têm versões independentes. A data abaixo identifica a edição desta documentação.
 
+## 2026-12-16 · Guia para agentes de IA
+
+- [Isso não é para humanos](isso-nao-e-para-humanos/README.md) reúne o roteiro de estudo, exercícios de interpretação e exemplos de como ensinar o NEXO.
+- O [README](README.md) e o [AGENTS.md](AGENTS.md) da raiz apontam para o mesmo guia. As versões do Parser e dos esqueletos permanecem inalteradas.
+
 ## 2026-12-16 · Edição inicial para o GitHub
 
 - **[Parser 0.2.1](NEXO_PARSER.md)**. Contrato de interpretação, incluindo escopo, condições, ativação, referências e resolução de conflitos.
