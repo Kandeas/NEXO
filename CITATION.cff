@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Ao citar o NEXO, identifique Gabriel Candeas e inclua o endereço do repositório original."
+title: "NEXO — Parser e esqueletos"
+authors:
+  - family-names: Candeas
+    given-names: Gabriel
+repository-code: "https://github.com/Kandeas/NEXO"
+url: "https://github.com/Kandeas/NEXO"
+date-released: 2026-12-16
+license:
+  - CC-BY-4.0
+  - MIT
