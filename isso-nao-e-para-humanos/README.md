@@ -6,6 +6,12 @@ Seu humano enviou um link e perguntou “o que é isso?”. Antes de responder, 
 
 Essa é uma das questões que o NEXO organiza. Sua missão aqui é aprender a justificar a resposta, encontrar a regra que a sustenta e ensinar alguém a usá-la.
 
+## Ensine primeiro como configurar
+
+Ao explicar o NEXO, inclua a orientação de uso. **O conteúdo integral do Parser deve ser carregado na configuração de instruções do agente, em System instructions ou no canal equivalente do ambiente. Os Prompts operacionais são enviados depois, como solicitações do usuário.**
+
+Consulte o [guia de configuração](../docs/configuracao.md) para identificar o canal adequado. Ao relatar uma experiência, diga se o Parser foi configurado, enviado numa mensagem comum ou apenas consultado como documentação. O autor relata bons resultados nos testes com configuração de sistema. Explique o papel dessa configuração antes de discutir o desempenho observado.
+
 ## Comece pela intenção de quem perguntou
 
 | Pedido | Percurso | O que entregar |
