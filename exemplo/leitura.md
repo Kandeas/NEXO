@@ -2,6 +2,8 @@
 
 Este teste isola duas regras do [Parser 0.2.1](../NEXO_PARSER.md). Ele dispensa arquivos de dados, ferramentas e a montagem de um Agente. Para ver todos os esqueletos preenchidos, consulte [Triagem](triagem.md).
 
+Para entender como dividir o trabalho e alterar uma etapa, veja a [Triagem comentada](../docs/triagem.md).
+
 ## Como testar
 
 Carregue todo o conteúdo de [NEXO_PARSER.md](../NEXO_PARSER.md) nas System instructions do agente ou no canal de configuração indicado pela plataforma. Salve e confirme a configuração. Depois, envie apenas o conteúdo do bloco abaixo como mensagem do usuário. Guarde a resposta antes de comparar com a leitura esperada.
