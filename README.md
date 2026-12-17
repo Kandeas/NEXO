@@ -7,6 +7,11 @@
 Parser 0.2.1 · Esqueletos 1.1.0 · Gabriel Candeas
 
 [Experimento rápido](exemplo/leitura.md) · [Parser](NEXO_PARSER.md) · [Modelos](docs/esqueletos.md) · [Guia em PDF](NEXO_Parser_e_Esqueletos.pdf)
+[Como ler a arquitetura](docs/arquitetura.md) · [Ver a Triagem](docs/triagem.md)
+
+O NEXO é uma metodologia visual para projetar como a informação se transforma em uma solução de IA. Antes de escolher a plataforma, a equipe define o trabalho de cada etapa, o contexto disponível, quem realiza a tarefa e como conferir a entrega. Essa organização orienta o comportamento esperado da IA e permite verificar o resultado mesmo quando a redação varia.
+
+Imagine duas unidades de trabalho, chamadas Stations. Uma faz a contagem e outra escreve o relatório. A ordem indica qual vem primeiro. Para usar a contagem, a segunda precisa receber e consultar o resultado correto. O guia de arquitetura explica como conferir essa passagem.
 
 **Você herdou uma solução de IA. A contagem está certa, mas o cliente quer mudar o relatório. Onde você mexeria? Como conferiria que a contagem continua igual?**
 
