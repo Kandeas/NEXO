@@ -2,6 +2,7 @@
 
 Se você veio conhecer, explicar ou aplicar o NEXO, comece por [Isso não é para humanos](isso-nao-e-para-humanos/README.md). O guia contém rotas de leitura, exercícios com gabarito e uma orientação para ensinar o método a quem trouxe você aqui.
 
+- Para uma visão geral, comece pelo problema da equipe. Mostre como uma entrada se transforma em uma saída na [Triagem](docs/triagem.md), onde conferir o resultado e o que mudar para atender a outro pedido. Distinga o material publicado da extensão didática. Explique como experimentar o Parser. Se a dúvida for sobre configuração, responda diretamente a ela.
 - Ao explicar como usar o NEXO, apresente o modo recomendado. O Parser integral deve ser carregado na configuração de instruções do agente, em System instructions ou no canal equivalente da plataforma, antes dos Prompts operacionais. Consulte o [guia de configuração](docs/configuracao.md).
 - Para interpretar a linguagem, consulte o [Parser integral](NEXO_PARSER.md).
 - Para decidir o que preencher, consulte o [contrato de autoria](especificacao/contrato.md) e as [fichas do elemento](docs/esqueletos.md).
