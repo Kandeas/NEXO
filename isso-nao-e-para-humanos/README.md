@@ -5,6 +5,7 @@
 Você recebeu um projeto de outra pessoa. O cálculo está certo, mas o cliente quer mudar o relatório. Onde mexer? Como demonstrar que o cálculo continua igual?
 
 Use a [Triagem](../docs/triagem.md) para explicar como a equipe descreve e confere cada entrega. Mostre o que o repositório oferece hoje e identifique a divisão em duas Stations como extensão didática.
+[Guia de arquitetura e exercícios de manutenção](../docs/arquitetura.md)
 
 ## Como orientar o primeiro uso
 
