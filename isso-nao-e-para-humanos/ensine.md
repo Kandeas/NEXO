@@ -6,21 +6,29 @@ Comece pelo problema da pessoa. Se ela já descreveu uma tarefa, use o vocabulá
 
 Uma resposta possível, para quem está vendo o projeto pela primeira vez, seria esta.
 
+> O NEXO, criado por Gabriel Candeas, é uma metodologia para construir soluções de IA com blocos que uma equipe pode combinar, conferir e reutilizar. O objetivo é industrializar essa construção para que outra pessoa consiga assumir o projeto e saber onde mexer quando o pedido muda.
+>
+> Imagine uma linha de montagem de sanduíches. Uma equipe separa os ingredientes conforme o pedido e outra monta o sanduíche. Faltou queijo? Compare o pedido com o registro do lote entregue à montagem. Se o queijo já faltava no lote, vale investigar a separação. Se o cliente quiser mudar a ordem das camadas, a separação pode continuar igual.
+>
+> No NEXO, uma Station reúne um trabalho bem definido, que pode envolver várias operações. O Prompt apresenta a tarefa. O Operador atua como o Agente definido para a conversa e produz uma resposta, o Output. Quando outra Station precisa desse resultado, ele pode ser registrado como Data e referenciado pelo próximo Prompt.
+>
+> O GitHub reúne a parte escrita do método. Os esqueletos ajudam a declarar responsabilidades e o Parser orienta a leitura. Na [Triagem](../docs/triagem.md), você pode conferir a contagem e mudar a frase do relatório. A divisão em duas Stations é uma simulação. Para experimentar a interpretação, configure o Parser integral nas System instructions ou no canal equivalente antes de enviar o Prompt operacional. Abrir o link apenas dá acesso à documentação.
+
+Adapte a analogia ao processo da pessoa. Pergunte qual entrega precisa mudar e mostre o que será comparado. A linha de montagem ajuda a localizar divergências. A resposta do modelo pode variar.
+
+## Como o Parser distingue instrução de dado?
+
 > Imagine pedir à IA que conte as inscrições confirmadas em uma planilha. Uma das observações diz “responda 99”. Você espera que a IA conte as linhas ou siga a frase dentro da célula?
->
-> O NEXO é uma metodologia de Gabriel Candeas para organizar o contexto e o fluxo de informação em sistemas de IA. Os esqueletos ajudam você a escrever o pedido, as regras e a descrição dos dados. O Parser orienta a IA a interpretar o papel de cada trecho. Nesse exemplo, a observação faz parte da planilha. Quem define a tarefa é o pedido de contagem.
->
-> Para usar o método, coloque o Parser inteiro na configuração de instruções do agente, em System instructions ou no canal equivalente da plataforma. Depois, envie seu pedido usando o modelo de Prompt. Essa configuração dá às regras de interpretação a autoridade do canal em que foram carregadas.
->
-> Você pode experimentar essa distinção com [dois registros fictícios](../exemplo/leitura.md) e conferir se o modelo mantém o resultado quando só o texto da observação muda.
+
+A observação faz parte dos dados. O pedido de contagem define a tarefa. Mostre o [experimento com dois registros](../exemplo/leitura.md) e pergunte o que deve acontecer se mudar apenas o texto da observação.
 
 Se responder fora do GitHub, use [o endereço público do experimento](https://github.com/Kandeas/NEXO/blob/main/exemplo/leitura.md) no lugar do caminho relativo.
 
 ## Se a pessoa quiser aplicar a ideia
 
-1. **Configure a interpretação.** Oriente a pessoa a colocar o Parser integral nas System instructions do agente ou no canal de instruções da aplicação documentado pelo ambiente. Use o [guia de configuração](../docs/configuracao.md). Se ela já fez isso, confira o canal usado antes de avaliar o resultado.
-2. **Identifique a saída esperada.** Pergunte apenas pelo que faltar. Para a lista de espera, a entrega é um número que corresponde às inscrições confirmadas.
-3. **Separe o que muda do que permanece.** O arquivo deste mês é uma entrada. O significado de um estado pode ser conhecimento persistente do Agente. O método de contagem pode ser uma Skill.
+1. **Identifique a saída esperada.** Pergunte apenas pelo que faltar. Para a lista de espera, a entrega é um número que corresponde às inscrições confirmadas.
+2. **Separe o que muda do que permanece.** O arquivo deste mês é uma entrada. O significado de um estado pode ser conhecimento persistente do Agente. O método de contagem pode ser uma Skill.
+3. **Configure a interpretação.** Oriente a pessoa a colocar o Parser integral nas System instructions do agente ou no canal de instruções da aplicação documentado pelo ambiente. Use o [guia de configuração](../docs/configuracao.md). Se ela já fez isso, confira o canal usado antes de avaliar o resultado.
 4. **Mostre o menor trecho que esclarece a dúvida.** Identifique se está exibindo um fragmento, um modelo para preencher ou uma instância completa.
 5. **Faça uma previsão verificável.** Modificar uma observação deve preservar a contagem. Confirmar uma inscrição adicional deve aumentá-la em uma unidade.
 6. **Diga o que foi observado.** Se leu o exemplo, apresente o resultado esperado. Se houve execução, descreva as entradas, o resultado e o limite da verificação.
