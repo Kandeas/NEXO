@@ -1,6 +1,6 @@
 # Experimento mínimo de interpretação
 
-Este teste isola duas regras do [Parser 0.2.1](../NEXO_PARSER.md). Ele dispensa arquivos de dados, ferramentas e a montagem de um Agente. Para ver todos os esqueletos preenchidos, consulte [Triagem](triagem.md).
+Este teste isola duas regras do [Parser 0.2.2](../NEXO_PARSER.md). Ele dispensa arquivos de dados, ferramentas e a montagem de um Agente. Para ver todos os esqueletos preenchidos, consulte [Triagem](triagem.md).
 
 Para entender como dividir o trabalho e alterar uma etapa, veja a [Triagem comentada](../docs/triagem.md).
 
