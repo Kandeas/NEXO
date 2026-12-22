@@ -52,3 +52,27 @@ class Documentacao(unittest.TestCase):
         for linguagem, nome in [("python", "contar.py"), ("csv", "pendencias.csv")]:
             blocos = re.findall(r"^```" + linguagem + r"\n(.*?)^```$", texto, re.M | re.S)
             self.assertIn(ler(RAIZ / "exemplo" / nome), blocos)
+
+    def test_inventario_d04(self):
+        for arquivo, prefixo, quantidade in [
+            ("contrato.md", "REF", 13),
+            ("casos.md", "D04", 16),
+        ]:
+            ids = re.findall(rf"^{prefixo}-(\d+) ", ler(ESPEC / arquivo), re.M)
+            self.assertEqual(ids, [f"{n:02}" for n in range(1, quantidade + 1)])
+
+    def test_referencias_preenchidas(self):
+        campos = ["Recurso", "Localização", "Finalidade", "Função", "Leitura"]
+        funcoes = {"instruções", "conhecimento", "dados", "exemplo", "implementação"}
+        for arquivo in ["exemplo/triagem.md", "docs/prompt.md",
+                        "especificacao/casos.md", "especificacao/contrato.md"]:
+            texto = ler(RAIZ / arquivo)
+            entradas = re.findall(r"^Recurso — .*?(?=\n\n|\n```|\Z)", texto, re.M | re.S)
+            self.assertTrue(entradas, arquivo)
+            for entrada in entradas:
+                with self.subTest(arquivo=arquivo, recurso=entrada.splitlines()[0]):
+                    pares = [linha.partition(" — ") for linha in entrada.splitlines()]
+                    self.assertEqual([p[0] for p in pares[:5]], campos)
+                    self.assertTrue(all(p[2].strip() for p in pares))
+                    self.assertIn(pares[3][2], funcoes)
+                    self.assertFalse(any(p[0] in campos for p in pares[5:]))
