@@ -124,10 +124,12 @@ Considere o conhecimento pertinente e seus limites de validade.
 natureza: referencia
 [/nexo]
 
-Arquivo — /projetos/chamados/.nexo/agents/triagem/MEMORY.md
-Proprietário — Triagem.
+Recurso — Memory de Triagem
+Localização — /projetos/chamados/.nexo/agents/triagem/MEMORY.md
 Finalidade — conhecimento persistente sobre o domínio de pendências.
-Leitura — integral em cada execução oficial.
+Função — conhecimento
+Leitura — Integral em cada execução oficial; admite arquivo vazio.
+Proprietário — Triagem
 
 ## Skills do Agente
 As habilidades abaixo compõem seu cinto de utilidades. Selecione as
@@ -140,9 +142,10 @@ Skills explicitamente solicitadas e utilize as Tools por seus métodos.
 natureza: referencia
 [/nexo]
 
+Recurso — contar-pendencias
+Localização — /projetos/chamados/.agents/skills/contar-pendencias/SKILL.md
 Finalidade — apurar a contagem exata de pendências abertas em um CSV.
-Arquivo — /projetos/chamados/.agents/skills/contar-pendencias/SKILL.md
-Função — procedimento instrucional disponível ao Agente Triagem.
+Função — instruções
 Leitura — procedimento completo antes da apuração por esse método.
 
 ### formatar-resumo
@@ -150,9 +153,10 @@ Leitura — procedimento completo antes da apuração por esse método.
 natureza: referencia
 [/nexo]
 
+Recurso — formatar-resumo
+Localização — /projetos/chamados/.agents/skills/formatar-resumo/SKILL.md
 Finalidade — apresentar uma contagem validada em uma linha de resumo.
-Arquivo — /projetos/chamados/.agents/skills/formatar-resumo/SKILL.md
-Função — procedimento instrucional disponível ao Agente Triagem.
+Função — instruções
 Leitura — procedimento completo antes da apresentação por esse método.
 ```
 
@@ -216,8 +220,11 @@ modo: sequencia
 natureza: referencia
 [/nexo]
 
-Arquivo — /projetos/chamados/.agents/skills/contar-pendencias/scripts/contar.py
+Recurso — contar.py
+Localização — /projetos/chamados/.agents/skills/contar-pendencias/scripts/contar.py
 Finalidade — contar registros abertos e devolver o resultado em JSON.
+Função — implementação
+Leitura — Consultar o contrato antes da operação.
 Contrato — recebe um caminho de CSV; sucesso em stdout e erros em stderr.
 Execução — Python disponível e autorizado no ambiente.
 
@@ -264,8 +271,11 @@ Leia o CSV, valide seus registros e conte os estados aberto e fechado.
 natureza: referencia
 [/nexo]
 
+Recurso — contar.py
 Localização — /projetos/chamados/.agents/skills/contar-pendencias/scripts/contar.py
 Finalidade — operação executável de leitura, validação e contagem.
+Função — implementação
+Leitura — Consultar o contrato antes da operação.
 
 ## Retorno
 Em sucesso, emita JSON em stdout com abertas e total e termine com código 0.
@@ -459,29 +469,38 @@ modo: sequencia
 natureza: referencia
 [/nexo]
 
-Projeto — /projetos/chamados/AGENTS.md
-Local — /projetos/chamados/analise/AGENTS.md
-Finalidade — instruções ambientais aplicáveis à execução.
-Leitura — conteúdo aplicável antes das ações dependentes.
+Recurso — Projeto: Acompanhamento de chamados
+Localização — /projetos/chamados/AGENTS.md
+Finalidade — Aplicar as instruções gerais do Projeto.
+Função — instruções
+Leitura — Conteúdo aplicável antes das ações dependentes.
+
+Recurso — Local: Análise operacional
+Localização — /projetos/chamados/analise/AGENTS.md
+Finalidade — Aplicar as instruções do Local efetivo.
+Função — instruções
+Leitura — Conteúdo aplicável antes das ações dependentes.
 
 ### Agente
 [nexo]
 natureza: referencia
 [/nexo]
 
-Identidade — Triagem.
-Arquivo — /projetos/chamados/.nexo/agents/triagem/AGENT.md
-Finalidade — identidade, responsabilidades, limites, Memory e Skills do Agente.
-Leitura — integral em cada execução oficial.
+Recurso — Triagem
+Localização — /projetos/chamados/.nexo/agents/triagem/AGENT.md
+Finalidade — Aplicar identidade, responsabilidades, comportamento, limites, Memory e Skills do Agente.
+Função — instruções
+Leitura — Integral em cada execução oficial.
 
 ### Dados de entrada
 [nexo]
 natureza: referencia
 [/nexo]
 
-Arquivo — /projetos/chamados/data/pendencias.csv
+Recurso — Pendências
+Localização — /projetos/chamados/data/pendencias.csv
 Finalidade — registros para apuração das pendências abertas.
-Função — dados de entrada.
+Função — dados
 Leitura — todos os registros necessários à contagem solicitada.
 
 ## Comando executivo

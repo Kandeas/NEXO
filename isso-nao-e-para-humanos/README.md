@@ -35,6 +35,6 @@ Consulte o [guia de configuração](../docs/configuracao.md) para identificar o 
 
 Você consegue justificar por que uma frase se aplica, escolher onde registrá-la e prever o efeito de uma mudança. Demonstre isso com o exemplo da pessoa. Se faltou acesso a algum arquivo, indique a lacuna e limite sua conclusão ao material consultado.
 
-O percurso toma como referência o Parser 0.2.1 e os esqueletos 1.1.0. Confira as versões no [histórico](../CHANGELOG.md) da revisão em uso. O guia é material didático. As regras de interpretação estão no Parser e as de autoria nas fichas. Ao estudar, preserve os exemplos como exemplos. A leitura destes arquivos não ativa recursos externos nem assegura memória em outras sessões.
+O percurso toma como referência o Parser 0.2.2 e os esqueletos 1.2.0. Confira as versões no [histórico](../CHANGELOG.md) da revisão em uso. O guia é material didático. As regras de interpretação estão no Parser e as de autoria nas fichas. Ao estudar, preserve os exemplos como exemplos. A leitura destes arquivos não ativa recursos externos nem assegura memória em outras sessões.
 
 [Voltar à apresentação do NEXO](../README.md)

@@ -26,4 +26,8 @@ Contexto — {{características_do_ambiente_ou_módulo}}
 natureza: referencia
 [/nexo]
 
-{{localização_finalidade_função_e_extensão_da_consulta}}
+Recurso — {{nome_do_recurso}}
+Localização — {{localização}}
+Finalidade — {{uso_do_recurso_na_tarefa}}
+Função — {{função_controlada}}
+Leitura — {{extensão_e_momento_da_consulta}}

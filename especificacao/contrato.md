@@ -1,6 +1,6 @@
-# Esqueletos 1.1.0 — Contrato de autoria
+# Esqueletos 1.2.0 — Contrato de autoria
 
-[Índice](../README.md) · [Parser 0.2.1](../NEXO_PARSER.md) · [Exemplo](../exemplo/triagem.md) · [Casos de aceite](casos.md)
+[Índice](../README.md) · [Parser 0.2.2](../NEXO_PARSER.md) · [Exemplo](../exemplo/triagem.md) · [Casos de aceite](casos.md)
 
 Esta seleção conserva os números das seções da especificação de origem. Cada documento da seção 5 reúne um modelo, seus critérios e as fichas correspondentes da seção 13. A seção 6 apresenta o caso Triagem. As regras de autoria descrevem como preencher os modelos. As menções a um editor indicam como representar os campos em uma interface.
 
@@ -116,7 +116,7 @@ Uma obrigação de detalhamento continua exigível e prevalece sobre uma prefer�
 
 ### 3.5. Referências e conteúdo literal
 
-Uma referência suficiente indica localização, finalidade e extensão da leitura. A finalidade de cada referência deve explicitar a função delegada quando ela não for inequívoca: instruções a aplicar, conhecimento a considerar, dados a processar, exemplo a interpretar ou implementação executável a utilizar pelo método autorizado. Os campos Arquivo, Finalidade, Função e Leitura são texto do corpo, não propriedades adicionais de [nexo]; implementação também não é um novo valor de natureza. O recurso pode fornecer identidade, conhecimento, procedimento ou dados. Um caminho conhecido não equivale a conteúdo consultado; uma operação solicitada não equivale a resultado observado.
+Em cada referência estruturada, escreva Recurso, Localização, Finalidade, Função e Leitura, nesta ordem. São campos do corpo, não chaves de [nexo]. A seção usa natureza: referencia. A função pertence à relação: o mesmo código pode ser dado para análise ou implementação para uso autorizado. Um caminho conhecido não equivale a conteúdo consultado; uma operação solicitada não equivale a resultado observado.
 
 Blocos de código comuns são literais. O campo `nexo-solicitacao` é a exceção definida pelo Parser para preservar a solicitação original em uma entrada instrucional autorizada. Dentro deste documento e de outros exemplos, o identificador permanece parte do conteúdo representado. Ao compor um Prompt real, a cerca deve preservar integralmente o texto recebido e ter comprimento suficiente para não ser encerrada por seu conteúdo.
 
@@ -188,7 +188,7 @@ Trecho de código ou marcação preservado da fonte.
 
 ## Origem e destino
 Localização — /projetos/exemplo/data/fonte.md
-Função — conteúdo informacional a analisar conforme a tarefa.
+Papel — conteúdo informacional a analisar conforme a tarefa.
 `````
 
 Esses preenchimentos são demonstrações de contenção, não novos formatos obrigatórios. A cerca externa de cinco crases usada neste documento permite exibir o modelo com sua cerca interna de quatro crases e o conteúdo preservado de três crases.
@@ -215,7 +215,7 @@ Conter esses recursos no conteúdo do Agente significa declarar seu pertenciment
 
 ### 4.3. Seleção do cinto de utilidades
 
-A entrada de cada Skill no Agente apresenta nome, finalidade e referência. A finalidade descreve a capacidade e oferece informação para reconhecer pertinência. O procedimento é consultado antes da ação que depende dele. As condições do método determinam sua aplicação concreta.
+A entrada de cada Skill no Agente apresenta os cinco campos comuns da referência. A finalidade descreve a capacidade e oferece informação para reconhecer pertinência. O procedimento é consultado antes da ação que depende dele. As condições do método determinam sua aplicação concreta.
 
 Uma solicitação explícita de Skill é considerada na realização da tarefa. A seleção por entendimento também permite mobilizar uma habilidade pertinente sem que o usuário tenha enumerado todos os métodos necessários. Uma Skill exigida e indisponível produz um impedimento a informar, não uma autorização para inventar capacidade ou ignorar o requisito.
 
@@ -313,7 +313,7 @@ A preparação é progressiva. compreender a solicitação e o Agente, cumprir a
 
 Na delimitação de conteúdo, campos de síntese recebem texto autoral compatível com a seção. Conteúdo externo preservado integralmente é referenciado ou delimitado por cerca que não possa ser encerrada por seu próprio conteúdo. Nomes usados como títulos são valores de linha única na emissão preferida; conteúdo com cabeçalhos próprios pertence ao corpo delimitado ou a recurso referenciado, não ao campo do título.
 
-Cada referência identifica localização, finalidade, função delegada e extensão de leitura quando necessárias para interpretar o recurso. Implementação executável é função documental, não valor novo de natureza. A amostra que explica o formato é exemplo; amostra efetiva para processamento é dado identificado como tal.
+A referência identifica o recurso, sua localização, finalidade, função e leitura. Implementação é função documental, não natureza. A amostra ilustrativa é exemplo; a amostra efetiva para processamento é dado.
 
 ### 12.7. Ausência explícita, mínimos e perfis
 
@@ -323,7 +323,61 @@ Na Tool, zero argumentos e ausência de gravação são valores conhecidos do co
 
 Os caminhos do perfil Codex continuam representações de materialização. A identidade documental do componente é compreensível sem esses caminhos. No perfil mostrado, diretório efetivo de Local e referências resolvíveis são necessários; em outro perfil, o identificador de contexto correspondente deve ser explícito. As restrições particulares do perfil não se tornam regras universais do Parser.
 
+### 12.9. Contrato de emissão textual e referências D04
+
+Com a mesma arquitetura, informações autorais ordenadas, versões, perfil de execução, associações, bases de caminho e regras de derivação, a autoria manual canônica e a tradução visual devem produzir arquivos textualmente idênticos.
+
+Nos documentos textuais gerados, use UTF-8 sem BOM, quebras LF, texto autoral comum em Unicode NFC, sem espaços finais e exatamente uma quebra final. Preserve literais, código, binários e conteúdos sensíveis conforme seus contratos. Não altere o conteúdo recebido para fazer uma comparação passar.
+
+REF-01  Use cinco campos comuns por referência documental estruturada. Recurso identifica o que se consulta; Localização informa onde encontrar o recurso (arquivo, diretório, URL ou identificador resolvível). Finalidade explica por que ele é necessário. Função delimita seu papel. Leitura indica extensão e momento da consulta.
+
+REF-02  Emita Recurso, Localização, Finalidade, Função e Leitura nessa ordem. Use um campo por linha, com espaço, travessão e espaço entre rótulo e valor. Não inclua explicações no valor de Função.
+
+REF-03  Cada campo comum ocorre uma única vez por entrada, mesmo quando o título identifica o recurso. A arquitetura pode fornecer valores inequívocos, inclusive a localização resolvida e a função fixa de uma associação.
+
+REF-04  Escolha um único valor exato: instruções, conhecimento, dados, exemplo ou implementação. Use minúsculas e acentos, sem ponto final. Instruções orientam ações autorizadas; conhecimento contextualiza escolhas; dados são processados; exemplo ilustra um padrão; implementação oferece capacidade executável. Explique o uso em Finalidade e Leitura.
+
+REF-05  Omita o grupo opcional sem referências. Não confunda ausência conhecida com informação pendente.
+
+REF-06  Emita uma ou mais entradas por grupo presente, respeitando os limites e as condições da ficha. Em PRM-04, represente Projeto e Local separadamente, somente quando aplicáveis.
+
+REF-07  Separe entradas consecutivas por uma linha em branco. Mantenha o controle da seção antes do corpo.
+
+REF-08  Não emita rótulos vazios, marcadores de modelo ou conteúdo de preenchimento artificial.
+
+REF-09  Se faltar um valor necessário ou a base do caminho for ambígua, indique a pendência e suspenda a emissão conforme do recurso afetado. Não invente nomes, funções ou caminhos.
+
+REF-10  Preserve os ancestrais. LOC-05 pertence a LOC-04 mesmo quando o recurso fica fora do Local. Uma referência não muda o pertencimento do destino.
+
+REF-11  Preserve a ordem autoral, não a posição dos símbolos na tela. Mantenha referências ao mesmo recurso com funções distintas. Evite duplicação acidental entre emissão automática e manual.
+
+REF-12  Depois de Leitura, emita apenas extensões previstas pela ficha, na ordem definida. Preserve Proprietário em AGE-07. Em SKL-06, quando declarados, Contrato e Execução complementam a referência à Tool, nessa ordem.
+
+REF-13  Uma referência não prova disponibilidade, leitura ou execução. Antes de depender do recurso, confirme acesso, autorização e resultado conforme o caso.
+
+Neste exemplo, a raiz do Projeto é a base do caminho relativo. Aqui o código é objeto de comparação. Se apenas ilustrar um padrão, use exemplo. Se uma Skill utilizar uma operação autorizada, aponte a capacidade como implementação. A extensão de leitura não concede permissão de execução.
+
+```markdown
+## Instruções locais
+Consulte a versão de referência antes de alterar o código correspondente.
+
+### Recursos locais
+[nexo]
+natureza: referencia
+[/nexo]
+
+Recurso — Implementação de referência
+Localização — project/prd/
+Finalidade — Comparar o código com a versão de referência.
+Função — dados
+Leitura — Consultar os arquivos pertinentes antes da alteração.
+```
+
 ## 16. Compatibilidade e migração
+
+### 16.1. Resultado recebido e estado vigente do Parser
+
+A comparação de origem entre 0.2.0 e 0.2.1 documentou P-01 e P-02. A versão 0.2.2 esclarece a função delegada, incluindo a exceção de implementação, sem acrescentar chaves ou valores de natureza. Compatibilidade semântica não significa conformidade de emissão. Preserve originais anteriores interpretáveis, inclusive referências de quatro campos e rótulos como Arquivo ou Diretório. Nas novas autorias e regenerações, aplique REF-01–REF-13. Reutilize apenas valores inequívocos, peça complementação se necessário e valide a migração antes de substituir o original. A leitura de documentos anteriores não exige reescrita em massa.
 
 ### 16.3. Escolhas incorporadas e seu impacto
 

@@ -2,6 +2,12 @@
 
 O Parser e os esqueletos têm versões independentes. A data abaixo identifica a edição desta documentação.
 
+## 2026-12-22 · Referências estruturadas e equivalência de autoria
+
+- O [Parser 0.2.2](NEXO_PARSER.md) esclarece como interpretar a função de cada recurso e os limites de uso de implementações.
+- Os [Esqueletos 1.2.0](especificacao/contrato.md) definem os cinco campos das referências estruturadas e as regras REF-01 a REF-13. A [Triagem](exemplo/triagem.md) mostra a aplicação. Documentos anteriores continuam interpretáveis quando o sentido é inequívoco.
+- Os [16 cenários D04](especificacao/casos.md) complementam os 16 casos de autoria. Eles descrevem como comparar a tradução visual com arquivos manuais de referência. A homologação do tradutor segue pendente.
+
 ## 2026-12-16 · Configuração do Parser
 
 - O [modo recomendado de uso](docs/configuracao.md) passa a apresentar explicitamente o carregamento integral do Parser em System instructions ou no canal de configuração da aplicação documentado pelo ambiente.

@@ -4,7 +4,7 @@
 > **Agente de IA? [Isso não é para humanos. Comece aqui.](isso-nao-e-para-humanos/README.md)**
 > Aprenda a ler o NEXO, teste sua interpretação e explique o método a quem trouxe você até aqui.
 
-Parser 0.2.1 · Esqueletos 1.1.0 · Gabriel Candeas
+Parser 0.2.2 · Esqueletos 1.2.0 · Gabriel Candeas
 
 [Experimento rápido](exemplo/leitura.md) · [Parser](NEXO_PARSER.md) · [Modelos](docs/esqueletos.md) · [Guia em PDF](NEXO_Parser_e_Esqueletos.pdf)
 [Como ler a arquitetura](docs/arquitetura.md) · [Ver a Triagem](docs/triagem.md)

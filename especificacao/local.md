@@ -47,7 +47,11 @@ Contexto — {{características_do_ambiente_ou_módulo}}
 natureza: referencia
 [/nexo]
 
-{{localização_finalidade_função_e_extensão_da_consulta}}
+Recurso — {{nome_do_recurso}}
+Localização — {{localização}}
+Finalidade — {{uso_do_recurso_na_tarefa}}
+Função — {{função_controlada}}
+Leitura — {{extensão_e_momento_da_consulta}}
 ````
 
 ## 5.2.3. Critérios de preenchimento e aplicação
@@ -161,9 +165,9 @@ Local não troca a identidade fixa do Agente. Orientações específicas compat�
 | Natureza efetiva | referencia local. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Recurso, finalidade, função e leitura necessários às orientações locais. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura para cada recurso das instruções locais. |
 | Ocorrência e condição | Entradas 0..n; grupo 0..1 com 1..n entradas quando houver recurso pertinente. |
 | Dependências | LOC-04; recurso pode estar fora do diretório, desde que resolvível. |
-| Campo do editor e forma de emissão | Editor admite endereços externos ao Local e repete entradas com natureza referencia. |
+| Campo do editor e forma de emissão | Editor admite endereços externos ao Local e repete entradas com natureza referencia. REF-01–REF-13: Separar nome e localização, inclusive para diretórios. |
 | Variações admitidas | Caminho absoluto ou base relativa declarada; localização não muda pertencimento por si só. |
 | Exemplo de aceite e limite | Aceite: /projeto/dados/base.csv como dados. Limite: omitir LOC-04 não autoriza anexar a referência ao ramo anterior. |

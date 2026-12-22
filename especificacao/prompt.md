@@ -56,31 +56,39 @@ modo: sequencia
 natureza: referencia
 [/nexo]
 
-Projeto — {{identificação_e_referência_do_contexto_geral}}
-Local — {{identificação_e_referência_do_contexto_efetivo}}
-Finalidade — instruções ambientais aplicáveis à execução.
-Leitura — conteúdo necessário antes das ações dependentes.
+Recurso — Projeto: {{nome_do_projeto}}
+Localização — {{localização_do_Projeto}}
+Finalidade — Aplicar as instruções gerais do Projeto.
+Função — instruções
+Leitura — Conteúdo aplicável antes das ações dependentes.
+
+Recurso — Local: {{nome_do_local}}
+Localização — {{localização_do_Local}}
+Finalidade — Aplicar as instruções do Local efetivo.
+Função — instruções
+Leitura — Conteúdo aplicável antes das ações dependentes.
 
 ### Agente
 [nexo]
 natureza: referencia
 [/nexo]
 
-Identidade — {{nome_do_agente}}
-Arquivo — {{caminho_resolvido_do_AGENT.md}}
-Finalidade — identidade, responsabilidades, comportamento, limites,
-            declaração da Memory e conjunto de Skills desse Agente.
-Leitura — integral em cada execução oficial.
+Recurso — {{nome_do_agente}}
+Localização — {{caminho_resolvido_do_AGENT.md}}
+Finalidade — Aplicar identidade, responsabilidades, comportamento, limites, Memory e Skills do Agente.
+Função — instruções
+Leitura — Integral em cada execução oficial.
 
 ### Dados de entrada
 [nexo]
 natureza: referencia
 [/nexo]
 
-{{identificação_finalidade_e_caminho_de_cada_Data_Arquivo}}
-
-Função — dados de entrada.
-Leitura — conteúdo necessário à atividade, após sua disponibilização.
+Recurso — {{nome_da_entrada}}
+Localização — {{localização_da_entrada}}
+Finalidade — {{uso_dos_dados}}
+Função — dados
+Leitura — Conteúdo necessário à atividade, após sua disponibilização.
 
 ## Comando executivo
 Após concluir a preparação, realize a solicitação abaixo.
@@ -181,10 +189,10 @@ A preparação termina antes da realização do comando. Os procedimentos seleci
 | Natureza efetiva | referencia local; destino instruções ambientais. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Identificação e referências ambientais pertinentes com finalidade e leitura; cada caminho realmente usado precisa ser resolvível. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura para cada contexto ambiental pertinente, com caminho resolvível. |
 | Ocorrência e condição | Grupo 0..1; referências a Projeto 0..1 e Local 0..1 conforme arquitetura, perfil e necessidade de consulta. |
 | Dependências | Contexto efetivo conhecido; se a necessidade existir e o caminho for desconhecido, registrar pendência. |
-| Campo do editor e forma de emissão | Gerador inclui somente referências ambientais pertinentes, podendo reutilizar conteúdo já válido conforme Parser. |
+| Campo do editor e forma de emissão | Gerador inclui somente referências ambientais pertinentes, podendo reutilizar conteúdo já válido conforme Parser. REF-01–REF-13: Uma entrada por contexto aplicável, função instruções. |
 | Variações admitidas | Ausência de um Local específico ou de consulta adicional não cria caminho fictício; informação ambiental pode vir do ambiente autorizado. |
 | Exemplo de aceite e limite | Aceite: Projeto conhecido sem Local adicional. Limite: condição de presença desconhecida não autoriza omissão silenciosa. |
 
@@ -203,10 +211,10 @@ A preparação termina antes da realização do comando. Os procedimentos seleci
 | Natureza efetiva | referencia local; destino instrucao. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Identidade e referência à definição que declara Memory individual e catálogo de Skills; leitura integral recorrente. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura; identificar o Agente que declara Memory e Skills e exigir leitura integral recorrente. |
 | Ocorrência e condição | Referência 1 por Prompt oficial deste perfil. |
 | Dependências | Agente associado; leitura integral e instruções da Memory antes da tarefa. |
-| Campo do editor e forma de emissão | Gerador deriva associação e emite localização, função e leitura; não copia inventário completo sem necessidade. |
+| Campo do editor e forma de emissão | Gerador deriva associação e emite os cinco campos comuns; não copia inventário completo sem necessidade. REF-01–REF-13: Função instruções; nome do Agente em Recurso. |
 | Variações admitidas | Referências adicionais a Skills no comando mantêm pertencimento ao Agente. |
 | Exemplo de aceite e limite | Aceite: AGENT.md de Triagem com sua Memory e Skills. Limite: referências apenas no Prompt não substituem declaração dos recursos no Agente. |
 
@@ -225,10 +233,10 @@ A preparação termina antes da realização do comando. Os procedimentos seleci
 | Natureza efetiva | referencia local; destino dados. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Identificação, finalidade e referência dos Data Arquivo de entrada necessários ao Prompt. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura por Data Arquivo de entrada necessário ao Prompt. |
 | Ocorrência e condição | Entradas 0..n; grupo preferido 0..1 com 1..n entradas quando existirem conexões de entrada pertinentes. |
 | Dependências | Arquivo consolidado antes do consumo; seleção pode depender de inspeção; futuros resultados não precisam existir antes do pipeline inteiro. |
-| Campo do editor e forma de emissão | Gerador agrupa referências de entrada e preserva função informacional; não inclui Data destino como entrada por suposição. |
+| Campo do editor e forma de emissão | Gerador agrupa referências de entrada e preserva função informacional; não inclui Data destino como entrada por suposição. REF-01–REF-13: Função dados; respeitar disponibilidade. |
 | Variações admitidas | A entrada do componente é repetida no corpo; nome do arquivo é instância, não novo tipo. |
 | Exemplo de aceite e limite | Aceite: CSV produzido por Station anterior antes do consumo. Limite: Data Fluxo não recebe caminho de arquivo estático inventado. |
 

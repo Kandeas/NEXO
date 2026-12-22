@@ -23,9 +23,11 @@ Skill {{skill_responsável}} e o contrato abaixo.
 natureza: referencia
 [/nexo]
 
+Recurso — {{nome_da_implementação}}
 Localização — {{caminho_ou_identificador_da_implementação}}
 Finalidade — {{capacidade_executável}}
-Consulta — {{documentação_necessária_ao_uso}}
+Função — implementação
+Leitura — {{contrato_necessário_antes_do_uso}}
 
 ## Retorno
 {{estrutura_tipos_e_significado_do_resultado}}

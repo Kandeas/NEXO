@@ -34,9 +34,9 @@ natureza: referencia
 [/nexo]
 
 Recurso — {{nome_do_recurso_ou_Tool}}
-Arquivo — {{localização}}
+Localização — {{localização}}
 Finalidade — {{uso_do_recurso_na_tarefa}}
-Função — {{instruções_conhecimento_dados_exemplo_ou_implementação}}
+Função — {{função_controlada}}
 Leitura — {{extensão_e_momento_da_consulta}}
 
 ## Variações e falhas previstas
