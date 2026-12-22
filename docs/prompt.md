@@ -16,11 +16,14 @@ Este trecho do Prompt preenchido localiza a entrada, explica sua finalidade e in
 natureza: referencia
 [/nexo]
 
-Arquivo — /projetos/chamados/data/pendencias.csv
+Recurso — Pendências
+Localização — /projetos/chamados/data/pendencias.csv
 Finalidade — registros para apuração das pendências abertas.
-Função — dados de entrada.
+Função — dados
 Leitura — todos os registros necessários à contagem solicitada.
 ```
+
+Os cinco campos ficam no corpo, na ordem apresentada. Em **Função**, use um único valor exato, sem ponto final. As opções são `instruções`, `conhecimento`, `dados`, `exemplo` e `implementação`. Consulte as [regras de emissão e migração](../especificacao/contrato.md).
 
 A seção fica sob `## Recursos associados`. Preserve esse título intermediário quando houver referências filhas. Cada recurso consultado mantém sua estrutura local e a função atribuída pela origem autorizada.
 

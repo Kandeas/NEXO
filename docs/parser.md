@@ -42,4 +42,6 @@ Use no máximo um bloco por seção, depois do título e antes do corpo. Escreva
 
 **Erro comum.** Escrever `arquivo: chamados.csv` dentro de `[nexo]` criaria uma sexta chave inválida. A localização é informação do corpo de uma referência.
 
+O campo **Função** também fica no corpo. Um script recebido para análise pode ter função `dados`. Quando uma Skill aponta para uma operação executável, a função é `implementação`. Esse valor não é uma natureza do Parser e a referência por si só não autoriza a execução. Consulte o contrato da operação e confira as permissões antes do uso.
+
 [Início](../README.md) · [Contrato integral](../NEXO_PARSER.md) · [Próximo capítulo](decisoes.md)
