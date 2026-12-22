@@ -33,31 +33,39 @@ modo: sequencia
 natureza: referencia
 [/nexo]
 
-Projeto — {{identificação_e_referência_do_contexto_geral}}
-Local — {{identificação_e_referência_do_contexto_efetivo}}
-Finalidade — instruções ambientais aplicáveis à execução.
-Leitura — conteúdo necessário antes das ações dependentes.
+Recurso — Projeto: {{nome_do_projeto}}
+Localização — {{localização_do_Projeto}}
+Finalidade — Aplicar as instruções gerais do Projeto.
+Função — instruções
+Leitura — Conteúdo aplicável antes das ações dependentes.
+
+Recurso — Local: {{nome_do_local}}
+Localização — {{localização_do_Local}}
+Finalidade — Aplicar as instruções do Local efetivo.
+Função — instruções
+Leitura — Conteúdo aplicável antes das ações dependentes.
 
 ### Agente
 [nexo]
 natureza: referencia
 [/nexo]
 
-Identidade — {{nome_do_agente}}
-Arquivo — {{caminho_resolvido_do_AGENT.md}}
-Finalidade — identidade, responsabilidades, comportamento, limites,
-            declaração da Memory e conjunto de Skills desse Agente.
-Leitura — integral em cada execução oficial.
+Recurso — {{nome_do_agente}}
+Localização — {{caminho_resolvido_do_AGENT.md}}
+Finalidade — Aplicar identidade, responsabilidades, comportamento, limites, Memory e Skills do Agente.
+Função — instruções
+Leitura — Integral em cada execução oficial.
 
 ### Dados de entrada
 [nexo]
 natureza: referencia
 [/nexo]
 
-{{identificação_finalidade_e_caminho_de_cada_Data_Arquivo}}
-
-Função — dados de entrada.
-Leitura — conteúdo necessário à atividade, após sua disponibilização.
+Recurso — {{nome_da_entrada}}
+Localização — {{localização_da_entrada}}
+Finalidade — {{uso_dos_dados}}
+Função — dados
+Leitura — Conteúdo necessário à atividade, após sua disponibilização.
 
 ## Comando executivo
 Após concluir a preparação, realize a solicitação abaixo.

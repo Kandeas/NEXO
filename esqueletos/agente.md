@@ -41,10 +41,12 @@ circunstâncias atuais e aos seus limites de validade.
 natureza: referencia
 [/nexo]
 
-Arquivo — {{caminho_resolvido_do_MEMORY.md}}
+Recurso — Memory de {{nome_do_agente}}
+Localização — {{caminho_resolvido_do_MEMORY.md}}
+Finalidade — Conhecimento persistente deste Agente.
+Função — conhecimento
+Leitura — Integral em cada execução oficial; admite arquivo vazio.
 Proprietário — {{nome_do_agente}}
-Finalidade — conhecimento persistente deste Agente.
-Leitura — integral em cada execução oficial; o arquivo pode estar vazio.
 
 ## Skills do Agente
 As habilidades declaradas abaixo compõem seu cinto de utilidades.
@@ -59,10 +61,11 @@ Utilize as Tools conforme as instruções das Skills responsáveis.
 natureza: referencia
 [/nexo]
 
+Recurso — {{nome_da_skill}}
+Localização — {{caminho_resolvido_do_SKILL.md}}
 Finalidade — {{capacidade_e_critério_de_pertinência}}
-Arquivo — {{caminho_resolvido_do_SKILL.md}}
-Função — procedimento instrucional de uma habilidade deste Agente.
-Leitura — método e recursos necessários antes de sua aplicação.
+Função — instruções
+Leitura — Método e recursos necessários antes de sua aplicação.
 
 ## Preferências de comunicação
 [nexo]
