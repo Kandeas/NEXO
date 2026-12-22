@@ -124,7 +124,7 @@ Data Arquivo precisa estar consolidado e disponível antes de seu consumo. Um ar
 | Informação necessária | Informação efetiva ou descrição suficiente para localizar/compreender/produzir o recurso conforme seu papel. |
 | Ocorrência e condição | Informação 1; seção descritiva 0..1 se o payload ou referência já for suficiente. |
 | Dependências | DAT-01; conteúdo externo preservado por referência ou literal conforme A02. |
-| Campo do editor e forma de emissão | Editor recebe conteúdo nativo ou sua referência; descrição não obriga copiar integralmente o payload. |
+| Campo do editor e forma de emissão | Editor recebe conteúdo nativo ou sua referência; descrição não obriga copiar integralmente o payload. REF-01–REF-13: Somente se houver referência estruturada; a descrição informacional por si só não a exige. |
 | Variações admitidas | Dados reais de amostra para processamento são identificados aqui ou no recurso efetivo com função dados. |
 | Exemplo de aceite e limite | Aceite: CSV externo com registros efetivos. Limite: amostra apenas ilustrativa não entra automaticamente na contagem. |
 
@@ -190,7 +190,7 @@ Data Arquivo precisa estar consolidado e disponível antes de seu consumo. Um ar
 | Informação necessária | Para entrada, fonte/localização ou forma de fornecimento; para saída, destino quando a tarefa/arquitetura exigir produção ou persistência; demais dados conhecidos de produtor/consumidor são complementares. |
 | Ocorrência e condição | Informação necessária 1 conforme papel entrada, destino ou ambos; seção 0..1 se as referências ou a arquitetura já a tornam explícita. |
 | Dependências | DAT-01/DAT-02; resolução antes de consumir ou produzir; não inventar procedência desconhecida não necessária. |
-| Campo do editor e forma de emissão | Editor condiciona campos ao papel; exige destino para persistência solicitada e fonte resolvível para entrada. |
+| Campo do editor e forma de emissão | Editor condiciona campos ao papel; exige destino para persistência solicitada e fonte resolvível para entrada. REF-01–REF-13: Somente se houver referência estruturada; a descrição informacional por si só não a exige. |
 | Variações admitidas | Data Fluxo pode ter canal/interlocutor de destino em vez de caminho; produtor pode ser Station anterior. |
 | Exemplo de aceite e limite | Aceite: fonte CSV para leitura e caminho de saída solicitado. Limite: ausência de destino de gravação necessário não é permissão para escolher qualquer local. |
 

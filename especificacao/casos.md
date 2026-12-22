@@ -1,8 +1,8 @@
-# 15. Casos de aceite dos esqueletos 1.1.0
+# 15. Casos de aceite dos esqueletos 1.2.0
 
 [Índice e modelos da seção 5](../docs/esqueletos.md) · [Exemplos da seção 3.6](contrato.md) · [Instâncias da seção 6](../exemplo/triagem.md)
 
-Use cada caso como exercício de leitura. Compare a situação descrita com a ficha do componente e a interpretação esperada. A versão de referência do Parser nesta edição é a 0.2.1.
+Use cada caso como exercício de leitura. Compare a situação descrita com a ficha do componente e a interpretação esperada. A versão de referência do Parser nesta edição é a 0.2.2.
 
 ### AC-01 — Projeto mínimo com informação essencial no corpo
 
@@ -17,7 +17,7 @@ Apure os chamados fornecidos neste projeto. A abrangência desta atuação
 é restrita aos arquivos recebidos para a atividade solicitada.
 ```
 
-PRJ-01 e a informação de PRJ-03 estão no núcleo. Não há contexto factual adicional, convenção ou referência a inventar. O editor pode capturar finalidade e abrangência em campos separados e produzir esse corpo. A leitura no Parser 0.2.0 de origem ou no canônico 0.2.1 reconhece a finalidade e o escopo sem exigir cabeçalhos extras. Se a abrangência não estivesse definida e fosse necessária, seria pendência de autoria, não autorização para ampliá-la.
+PRJ-01 e a informação de PRJ-03 estão no núcleo. Não há contexto factual adicional, convenção ou referência a inventar. O editor pode capturar finalidade e abrangência em campos separados e produzir esse corpo. A leitura no Parser 0.2.0 de origem ou no canônico 0.2.2 reconhece a finalidade e o escopo sem exigir cabeçalhos extras. Se a abrangência não estivesse definida e fosse necessária, seria pendência de autoria, não autorização para ampliá-la.
 
 ### AC-02 — Local com recurso externo ao seu diretório
 
@@ -48,9 +48,10 @@ Consulte a fonte necessária antes da análise dependente.
 natureza: referencia
 [/nexo]
 
-Arquivo — /projeto/dados/base.csv
+Recurso — Base de análise
+Localização — /projeto/dados/base.csv
 Finalidade — fornecer os registros da análise.
-Função — dados.
+Função — dados
 Leitura — registros necessários antes do consumo.
 ```
 
@@ -76,10 +77,12 @@ Leia integralmente sua Memory em cada execução oficial antes da tarefa.
 natureza: referencia
 [/nexo]
 
-Arquivo — /projeto/.nexo/agents/apoio/MEMORY.md
-Proprietário — Apoio.
+Recurso — Memory de Apoio
+Localização — /projeto/.nexo/agents/apoio/MEMORY.md
 Finalidade — conhecimento persistente individual.
-Leitura — integral em cada execução oficial.
+Função — conhecimento
+Leitura — Integral em cada execução oficial; admite arquivo vazio.
+Proprietário — Apoio
 
 ## Skills do Agente
 Conjunto de Skills adicionais: vazio.
@@ -104,9 +107,10 @@ A entrada compartilhada em ambos os catálogos é concretamente:
 natureza: referencia
 [/nexo]
 
-Arquivo — /projeto/.agents/skills/contar/SKILL.md
+Recurso — contar
+Localização — /projeto/.agents/skills/contar/SKILL.md
 Finalidade — apurar uma contagem exata dos registros recebidos.
-Função — procedimento instrucional desta habilidade disponível ao Agente.
+Função — instruções
 Leitura — procedimento antes da ação dependente.
 ```
 
@@ -191,14 +195,16 @@ Em PRJ-05, sob as diretrizes preenchidas do Projeto, as duas entradas são:
 natureza: referencia
 [/nexo]
 
-Arquivo — /projeto/regras/procedimento.md
+Recurso — Procedimento autorizado
+Localização — /projeto/regras/procedimento.md
 Finalidade — fornecer o procedimento autorizado para a atividade.
-Função — instruções.
+Função — instruções
 Leitura — procedimento completo antes da ação dependente.
 
-Arquivo — /projeto/dados/base.csv
+Recurso — Base de análise
+Localização — /projeto/dados/base.csv
 Finalidade — fornecer os registros a analisar.
-Função — dados.
+Função — dados
 Leitura — registros necessários antes do consumo.
 ```
 
@@ -344,10 +350,11 @@ Invoque estado() para obter a situação informada pela capacidade.
 natureza: referencia
 [/nexo]
 
-Identificador — estado, operação nativa hipotética deste caso.
+Recurso — estado
+Localização — estado
 Finalidade — obter a situação atual.
-Função — implementação executável.
-Consulta — contrato da capacidade antes do uso.
+Função — implementação
+Leitura — contrato da capacidade antes do uso.
 
 ## Retorno
 Texto com a situação ou diagnóstico de falha conforme o contrato.
@@ -365,3 +372,39 @@ informe o impedimento da consulta sem afirmar uma situação observada.
 ```
 
 Zero parâmetros e zero efeitos de gravação são conhecidos e declarados. Não há campo vazio obrigatório nem chave nova no controle. A operação é uma hipótese documental: seu nome não comprova que exista no ambiente. TOL-05 identifica a capacidade em vez de criar um caminho de script fictício.
+
+### Homologação da equivalência de autoria — D04
+
+Prepare os arquivos manuais de referência independentemente do tradutor. Compare o conjunto de caminhos relativos e os bytes de cada arquivo completo, sem normalização posterior. Repita a tradução. Registre arquivo, primeira diferença, valor esperado e observado. Reprove diferenças de texto, ordem, estrutura ou sentido, omissões e informações sem origem autorizada. Nos casos negativos, exija o diagnóstico e a ausência de emissão indevida. Estes são critérios, não resultados de execução.
+
+D04-01  Local com uma referência: cinco campos na ordem definida.
+
+D04-02  Projeto com várias entradas: preservar ordem e linha em branco.
+
+D04-03  Skill com Tool executável: implementação e extensões aplicáveis.
+
+D04-04  Agente com Memory: conhecimento e Proprietário após Leitura.
+
+D04-05  Agente com Skills: instruções em cada associação.
+
+D04-06  Prompt com Data: dados e condição de disponibilidade.
+
+D04-07  Amostra ilustrativa: exemplo, sem processamento como entrada real.
+
+D04-08  Origem externa: preservar a localização e sua base.
+
+D04-09  Destino interno: resolver nome e caminho da arquitetura.
+
+D04-10  Identificação ausente e não derivável: impedir emissão.
+
+D04-11  Função fora da lista, com ponto ou grafia divergente: rejeitar.
+
+D04-12  Grupo opcional vazio: omitir sem deslocar descendentes.
+
+D04-13  Mesmo recurso com funções distintas: preservar ambas as entradas.
+
+D04-14  Documento anterior com quatro campos: interpretar se inequívoco; migrar sem inventar.
+
+D04-15  Marcadores NEXO no conteúdo de dados: manter a fronteira informacional.
+
+D04-16  Duas traduções consecutivas: mesmos arquivos e bytes do gabarito manual.

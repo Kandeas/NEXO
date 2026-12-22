@@ -171,7 +171,7 @@ Na atualização por append, acrescenta-se uma célula completa e preservam-se o
 | Informação necessária | Origem do registro quando conhecida e relevante para sua interpretação. |
 | Ocorrência e condição | Seção 0..1 por célula; procedência pode estar no corpo; consulta externa é declarada como referência se necessária. |
 | Dependências | MEM-01/MEM-02; preservar a função informacional da fonte. |
-| Campo do editor e forma de emissão | Editor oferece origem; não exige fonte inexistente para preencher todas as células. |
+| Campo do editor e forma de emissão | Editor oferece origem; não exige fonte inexistente para preencher todas as células. REF-01–REF-13: Somente se houver referência estruturada; a descrição informacional por si só não a exige. |
 | Variações admitidas | Citação, identificação de conversa ou referência documental contextual são admitidas sem nova propriedade NEXO. |
 | Exemplo de aceite e limite | Aceite: decisão do responsável em 30/11. Limite: atribuição desconhecida não deve ser inventada. |
 

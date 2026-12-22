@@ -48,9 +48,11 @@ Skill {{skill_responsável}} e o contrato abaixo.
 natureza: referencia
 [/nexo]
 
+Recurso — {{nome_da_implementação}}
 Localização — {{caminho_ou_identificador_da_implementação}}
 Finalidade — {{capacidade_executável}}
-Consulta — {{documentação_necessária_ao_uso}}
+Função — implementação
+Leitura — {{contrato_necessário_antes_do_uso}}
 
 ## Retorno
 {{estrutura_tipos_e_significado_do_resultado}}
@@ -184,10 +186,10 @@ O código é uma implementação distinta do texto instrucional. Blocos de códi
 | Natureza efetiva | referencia local; destino implementação executável. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Localização ou identificador resolvível da capacidade, função e consulta necessária. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura; localizar a capacidade por caminho ou identificador resolvível. |
 | Ocorrência e condição | Informação de implementação 1; referência 1 na emissão documental quando a capacidade é externa ao contrato. |
 | Dependências | TOL-04; capacidade disponível e autorizada antes do uso. |
-| Campo do editor e forma de emissão | Editor aceita caminho, operação nativa ou identificador de capacidade; emite referência ao suporte real. |
+| Campo do editor e forma de emissão | Editor aceita caminho, operação nativa ou identificador de capacidade; emite referência ao suporte real. REF-01–REF-13: Função implementação; identificador resolvível em Localização. |
 | Variações admitidas | Código incorporado ou assinatura nativa pode localizar a capacidade sem criar arquivo fictício; formato próprio preservado. |
 | Exemplo de aceite e limite | Aceite: script da Skill ou operação nativa identificada. Limite: implementação é rótulo de função, não sexto valor de natureza. |
 

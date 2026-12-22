@@ -47,9 +47,10 @@ natureza: conhecimento
 natureza: referencia
 [/nexo]
 
-Arquivo — {{localização}}
+Recurso — {{nome_do_recurso}}
+Localização — {{localização}}
 Finalidade — {{uso_do_recurso_na_tarefa}}
-Função — {{instruções_conhecimento_dados_exemplo_ou_implementação}}
+Função — {{função_controlada}}
 Leitura — {{extensão_e_momento_da_consulta}}
 
 ## Convenções
@@ -167,11 +168,11 @@ Procedimentos especializados reutilizáveis são mantidos nas Skills pertinentes
 | Natureza efetiva | referencia local. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Localização, finalidade, função delegada e extensão da consulta de cada recurso de apoio. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura para cada apoio às diretrizes. |
 | Ocorrência e condição | Entradas 0..n; grupo preferido 0..1 com 1..n entradas se houver recursos pertinentes. |
 | Dependências | PRJ-04 existente; consulta antes da ação dependente e por meio autorizado. |
-| Campo do editor e forma de emissão | Editor repete entradas; emite título, natureza referencia e campos no corpo. |
-| Variações admitidas | Nome do recurso pode ser campo do corpo; referência de Convenções tem ancestral PRJ-06 em composição explicitamente definida. |
+| Campo do editor e forma de emissão | Editor repete entradas; emite título, natureza referencia e campos no corpo. REF-01–REF-13: Função conforme o uso de cada apoio. |
+| Variações admitidas | Recurso é obrigatório no corpo; referência de Convenções tem ancestral PRJ-06 em composição explicitamente definida. |
 | Exemplo de aceite e limite | Aceite: manual como instruções e base como dados, com leitura delimitada. Limite: caminho sem função suficiente precisa esclarecimento. |
 
 <a id="prj-06"></a>

@@ -59,9 +59,9 @@ natureza: referencia
 [/nexo]
 
 Recurso — {{nome_do_recurso_ou_Tool}}
-Arquivo — {{localização}}
+Localização — {{localização}}
 Finalidade — {{uso_do_recurso_na_tarefa}}
-Função — {{instruções_conhecimento_dados_exemplo_ou_implementação}}
+Função — {{função_controlada}}
 Leitura — {{extensão_e_momento_da_consulta}}
 
 ## Variações e falhas previstas
@@ -218,10 +218,10 @@ Uma Skill pode ser apenas instrucional. Quando possui Tool, seu procedimento exp
 | Natureza efetiva | referencia local. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Localização, função delegada, finalidade e leitura dos recursos efetivamente utilizados, incluindo Tools quando houver. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura para cada recurso utilizado, inclusive Tools. |
 | Ocorrência e condição | Entradas 0..n; grupo 0..1 com 1..n entradas quando método tem recursos associados. |
 | Dependências | SKL-05; Tool usada pela Skill responsável e recurso consultado antes da ação dependente. |
-| Campo do editor e forma de emissão | Editor oferece recursos repetíveis com tipo documental de função; emite referência, não novas chaves. |
+| Campo do editor e forma de emissão | Editor oferece recursos repetíveis com tipo documental de função; emite referência, não novas chaves. REF-01–REF-13: Para capacidade executável, implementação. Após Leitura, Contrato e Execução, nessa ordem, se declarados. |
 | Variações admitidas | Habilidade inteiramente instrucional pode ter zero Tools e zero referências adicionais. |
 | Exemplo de aceite e limite | Aceite: Skill formatar sem Tool e Skill contar com script. Limite: presença no catálogo não comprova instalação da operação. |
 

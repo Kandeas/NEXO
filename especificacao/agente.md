@@ -16,7 +16,7 @@ O conteúdo de Agente define a identidade assumida pelo Operador, suas responsab
 | Limites | Delimitar responsabilidade e restrições do papel | `##`, instrucao |
 | Exemplos dos limites | Ilustrar a aplicação sem criar tarefa concreta | `###`, exemplo |
 | Memory do Agente | Exigir consulta ao conhecimento individual antes da tarefa | `##`, instrucao |
-| Referência de Memory | Declarar localização, proprietário, finalidade e leitura | `###`, referencia com função de conhecimento |
+| Referência de Memory | Declarar os cinco campos comuns e o proprietário | `###`, referencia com função de conhecimento |
 | Skills do Agente | Definir o conjunto disponível e orientar sua seleção | `##`, instrucao |
 | Referência de cada Skill | Declarar capacidade, pertinência e localização do método | `###`, referencia com função instrucional |
 | Preferências de comunicação | Orientar escolhas compatíveis com as obrigações | `##`, instrucao com força preferencia, quando existente |
@@ -67,10 +67,12 @@ circunstâncias atuais e aos seus limites de validade.
 natureza: referencia
 [/nexo]
 
-Arquivo — {{caminho_resolvido_do_MEMORY.md}}
+Recurso — Memory de {{nome_do_agente}}
+Localização — {{caminho_resolvido_do_MEMORY.md}}
+Finalidade — Conhecimento persistente deste Agente.
+Função — conhecimento
+Leitura — Integral em cada execução oficial; admite arquivo vazio.
 Proprietário — {{nome_do_agente}}
-Finalidade — conhecimento persistente deste Agente.
-Leitura — integral em cada execução oficial; o arquivo pode estar vazio.
 
 ## Skills do Agente
 As habilidades declaradas abaixo compõem seu cinto de utilidades.
@@ -85,10 +87,11 @@ Utilize as Tools conforme as instruções das Skills responsáveis.
 natureza: referencia
 [/nexo]
 
+Recurso — {{nome_da_skill}}
+Localização — {{caminho_resolvido_do_SKILL.md}}
 Finalidade — {{capacidade_e_critério_de_pertinência}}
-Arquivo — {{caminho_resolvido_do_SKILL.md}}
-Função — procedimento instrucional de uma habilidade deste Agente.
-Leitura — método e recursos necessários antes de sua aplicação.
+Função — instruções
+Leitura — Método e recursos necessários antes de sua aplicação.
 
 ## Preferências de comunicação
 [nexo]
@@ -250,15 +253,15 @@ Um conjunto vazio pode ser declarado sem inventar habilidades. A indisponibilida
 | Elemento proprietário | Agente |
 | Nome do componente | Referência de Memory |
 | Título ou representação emitida | Conhecimento persistente |
-| Responsabilidade | Declarar localização, proprietário, finalidade e leitura. |
+| Responsabilidade | Declarar os cinco campos comuns e o proprietário. |
 | Nível e ancestral | 3; ancestral: AGE-06. |
 | Natureza efetiva | referencia local; destino conhecimento. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Localização resolvível da Memory, proprietário, finalidade e extensão integral da leitura. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura; acrescentar Proprietário e indicar leitura integral da Memory. |
 | Ocorrência e condição | Referência individual 1 por Agente; não é coleção de memórias compartilhadas neste perfil. |
 | Dependências | AGE-06; recurso existente e acessível na execução, podendo estar vazio. |
-| Campo do editor e forma de emissão | Editor captura associação individual; emite título preferido, natureza referencia e campos do corpo. |
+| Campo do editor e forma de emissão | Editor captura associação individual; emite título preferido, natureza referencia e campos do corpo. REF-01–REF-13: Função conhecimento; acrescentar Proprietário após Leitura. |
 | Variações admitidas | Nome de definição Referência de Memory e título Conhecimento persistente são mapeados, não componentes distintos. |
 | Exemplo de aceite e limite | Aceite: /projeto/.nexo/agents/triagem/MEMORY.md pertencente a Triagem. Limite: sem localização necessária, manter composição dependente pendente. |
 
@@ -299,10 +302,10 @@ Um conjunto vazio pode ser declarado sem inventar habilidades. A indisponibilida
 | Natureza efetiva | referencia local; destino instrucao. |
 | Força e modo | Força e modo não aplicáveis a conteúdo informacional; não emitir esses campos no controle. |
 | Controles previstos/admitidos | natureza declarada/herdada conforme a ficha; quando e ativo só quando explicitamente aplicáveis no contexto autorizado; sem forca ou modo locais e sem promoção a instrução. |
-| Informação necessária | Nome da habilidade, capacidade/pertinência, referência resolvível e extensão da consulta do método. |
+| Informação necessária | Recurso, Localização, Finalidade, Função e Leitura; explicitar capacidade, pertinência e extensão da consulta ao método. |
 | Ocorrência e condição | 0..n entradas por conjunto; 1 por associação declarada; cada uma é instância deste componente. |
 | Dependências | AGE-08; consultar a Skill selecionada antes da ação dependente; Skill de inspeção antes de inspecionar quando necessária. |
-| Campo do editor e forma de emissão | Editor repete associação e usa nome variável da Skill no título; corpo declara função instrucional. |
+| Campo do editor e forma de emissão | Editor repete associação e usa nome variável da Skill no título; corpo declara função instrucional. REF-01–REF-13: Função instruções; repetir o nome em Recurso. |
 | Variações admitidas | A mesma Skill pode ser reutilizada em outro Agente; referências repetidas semanticamente idênticas podem ser reconhecidas sem exigir ações duplicadas. |
 | Exemplo de aceite e limite | Aceite: Triagem e Revisão referenciam a mesma Skill contar. Limite: reutilização não transfere a Memory entre Agentes. |
 
